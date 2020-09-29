@@ -6,6 +6,8 @@ Easily send customized Slack notifications as a part of your CI/CD pipeline, usi
 
 ## Usage
 
+The Slack orb makes use of OAuth to post messages to your Slack workspace. Follow our [setup guide](./Setup) for authenticating with Slack.
+
 For full usage guidelines, see the [orb registry listing](http://circleci.com/orbs/registry/orb/circleci/slack).
 
 ## Templates
@@ -14,9 +16,9 @@ The Slack Orb comes with a number of included templates to get your started with
 
 | Template Preview  | Template  | Description |
 | ------------- | ------------- | ------------- |
-| ![basic fail](https://raw.githubusercontent.com/CircleCI-Public/slack-orb/Major-block-kit-redesign/.github/img/basic_fail_1.png)| basic_fail_1   | Should be used with the "fail" event. |
-| ![successful tagged deploy](https://raw.githubusercontent.com/CircleCI-Public/slack-orb/Major-block-kit-redesign/.github/img/success_tagged_deploy_1.png) | success_tagged_deploy_1   | To be used in the event of a successful deployment job. _see orb usage examples_ |
-| ![basic on hold](https://raw.githubusercontent.com/CircleCI-Public/slack-orb/Major-block-kit-redesign/.github/img/basic_on_hold_1.png)  | basic_on_hold_1   | To be used in the on-hold job. _see orb usage examples_  |
+| ![basic fail](./img/templates/basic_fail_1.png)| basic_fail_1   | Should be used with the "fail" event. |
+| ![successful tagged deploy](./img/templates/success_tagged_deploy_1.png) | success_tagged_deploy_1   | To be used in the event of a successful deployment job. _see orb usage examples_ |
+| ![basic on hold](./img/templates/basic_on_hold_1.png)  | basic_on_hold_1   | To be used in the on-hold job. _see orb usage examples_  |
 
 
 ## Custom Message Template
