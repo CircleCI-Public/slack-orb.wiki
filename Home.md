@@ -1,6 +1,3 @@
-# PREVIEW
-This wiki is a preview for Slack orb version 4.0.0, due to release October 12th 2020
-
 # Slack Orb For CircleCI
 
 Easily send customized Slack notifications as a part of your CI/CD pipeline, using rich templates.
