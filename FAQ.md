@@ -42,4 +42,14 @@ Typical questions about the Slack orb
 **A:**
   Yes, the `channel` parameter accepts a comma separated list of channel IDs. By default the Orb will attempt to post to `$SLACK_DEFAULT_CHANNEL`.
 
+  See [How to set Slack channel](How_to_set_Slack_channel).
+
+ ---
+
+ **Q:**
+  Does it work on Alpine Linux?
+
+**A:**
+  Yes, but both CURL and JQ must be installed on the Docker image prior to running the Slack Orb.
+
  ---
