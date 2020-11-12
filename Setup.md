@@ -26,7 +26,7 @@ The Slack orb only requires the ability to post chat messages and upload files s
 
 ![Create a new slack app](./img/auth/slack_app_scopes.png)
 
-#### Note: In order to receives slack notifications to a private channel, you will need to add your slack app to the channel. 
+#### Note: In order to receive slack notifications in a private channel, you will need to add your slack app to the channel. 
 
 ## 3. Install and Receive Token
 
