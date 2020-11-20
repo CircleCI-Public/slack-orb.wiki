@@ -18,7 +18,7 @@ You can get the basic structure of your template from the [Block Kit Builder](ht
 With your template file in the system, we can now export the template as an environment variable. On CircleCI we need to make use of the `$BASH_ENV` environment variable, to persist our environment across steps.
 
 ```shell
-echo 'export MY_ORB_TEMPLATE=/tmp/MyOrbName/SlackTemplate.json' >> $BASH_ENV
+echo 'export MY_ORB_TEMPLATE=$(cat /tmp/MyOrbName/SlackTemplate.json)' >> $BASH_ENV
 ```
 
 ## 3. Use The Template
