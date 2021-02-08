@@ -12,7 +12,7 @@ Then select which Slack workspace in which to install this app.
 
 ## 2. Permissions
 
-On the next page you should see `scopes` which will give us the proper permissions we need for our Slack application.
+On the next page you may select from different features to add to your app, we will select the "Permissions" area, where we will add "scopes", which will give us the proper permissions we need for our Slack application.
 
 The Slack orb only requires the ability to post chat messages and upload files so we supply these three Oauth Scopes:
 
