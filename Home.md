@@ -16,7 +16,7 @@ The Slack Orb comes with a number of included templates to get your started with
 
 | Template Preview  | Template  | Description |
 | ------------- | ------------- | ------------- |
-| ![basic_success_1](./.github/img/basic_success_1.png)  | basic_success_1   | Should be used with the "pass" event. |
+| ![basic_success_1](./img/templates/basic_success_1.png)  | basic_success_1   | Should be used with the "pass" event. |
 | ![basic fail](./img/templates/basic_fail_1.png)| basic_fail_1   | Should be used with the "fail" event. |
 | ![successful tagged deploy](./img/templates/success_tagged_deploy_1.png) | success_tagged_deploy_1   | To be used in the event of a successful deployment job. _see orb usage examples_ |
 | ![basic on hold](./img/templates/basic_on_hold_1.png)  | basic_on_hold_1   | To be used in the on-hold job. _see orb usage examples_  |
