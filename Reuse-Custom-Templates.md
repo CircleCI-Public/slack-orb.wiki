@@ -23,7 +23,7 @@ Follow the [CircleCI docs to create a Context](https://circleci.com/docs/2.0/con
 
 ![Create a context for Slack templates](./img/docs/slack-templates-context.png)
 
-## 4. Add template to Context.
+## 3. Add template to Context.
 
 Now you can create environment variables containing your Slack template JSON that was copied earlier. The name you give the environment variable will be the name of the template.
 
