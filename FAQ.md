@@ -53,3 +53,13 @@ Typical questions about the Slack orb
   Yes, but both CURL and JQ must be installed on the Docker image prior to running the Slack Orb.
 
  ---
+
+**Q:**
+  Does it work on Windows?
+
+**A:**
+  **No.** This orb is written entirely in Bash, designed for Linux to be run in the shell. While there is a `bash.exe` available in the CircleCI Windows VMs, not all of the installed tools are _exactly_ the same as their true GNU linux counterparts. Specifically, the version of `sed` found within Windows (technically the same version) is not behaving exactly the same way in Windows as it does within Linux/Mac.
+
+Alternative integrations will be required for Windows based builds. Consider connecting our [CircleCI Webhooks](https://circleci.com/docs/2.0/webhooks/) with an automation service which connects to Slack.
+
+---
